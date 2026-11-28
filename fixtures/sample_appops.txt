@@ -1,0 +1,9 @@
+# Synthetic `cmd appops get` output — fictional apps, for testing only.
+Uid 10123: package com.example.flashlight
+  ACCESS_FINE_LOCATION: allow; time=+1h ago; duration=+5s ago
+  READ_CONTACTS: allow; time=+2h ago
+  CAMERA: ignore; time=+3h ago
+  RECORD_AUDIO: deny; time=+4h ago
+Uid 10124: package com.example.notes
+  READ_EXTERNAL_STORAGE: allow; time=+30m ago
+  POST_NOTIFICATIONS: allow; time=+10m ago

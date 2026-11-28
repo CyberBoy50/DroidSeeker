@@ -1,0 +1,12 @@
+# Synthetic permission dump — fictional apps, for testing only.
+package: com.example.flashlight
+  android.permission.ACCESS_FINE_LOCATION: granted=true
+  android.permission.CAMERA: granted=true
+  android.permission.READ_CONTACTS: granted=true
+  android.permission.INTERNET: granted=true
+package: com.example.notes
+  requested permissions:
+    android.permission.READ_EXTERNAL_STORAGE
+    android.permission.POST_NOTIFICATIONS
+    android.permission.ACCESS_FINE_LOCATION
+    android.permission.READ_SMS

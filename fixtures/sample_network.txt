@@ -1,0 +1,7 @@
+# Synthetic network-connection log — fictional apps and hosts, for testing only.
+10:00:01 com.example.flashlight -> 142.250.1.1:443 tcp sent=2048 recv=8192
+10:00:02 com.example.flashlight -> https://google-analytics.com/collect sent=512 recv=128
+10:00:03 com.example.flashlight -> https://graph.facebook.com/v18.0/events sent=1024 recv=256
+10:00:04 com.example.flashlight -> https://api.appsflyer.com/events sent=768 recv=128
+10:00:05 com.example.notes -> https://notes-sync.example.org/backup sent=4096 recv=512
+10:00:06 com.example.flashlight -> 93.184.216.34:443 tcp sent=1572864 recv=256
